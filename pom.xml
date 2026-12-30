@@ -61,7 +61,7 @@
     <revision>0.0.2-SNAPSHOT</revision>
     <aspectj.version>1.9.27</aspectj.version>
     <aspectj-mavem-plugin.version>1.17.1</aspectj-mavem-plugin.version>
-    <jackson.version>2.23.0</jackson.version>
+    <jackson.version>2.23.1</jackson.version>
     <jackson-annotations.version>2.23</jackson-annotations.version>
     <jetty.version>11.0.25</jetty.version>
     <jersey.version>3.1.12</jersey.version>
@@ -76,7 +76,7 @@
     <postgresql.version>42.7.7</postgresql.version>
     <maven-gpg-plugin.version>3.2.8</maven-gpg-plugin.version>
     <maven-central-publishing-plugin.version>0.12.0</maven-central-publishing-plugin.version>
-    <maven-source-plugin.version>3.4.0</maven-source-plugin.version>
+    <maven-source-plugin.version>3.5.0</maven-source-plugin.version>
     <maven-javadoc-plugin.version>3.12.0</maven-javadoc-plugin.version>
     <maven-failsafe-plugin.version>3.7.0</maven-failsafe-plugin.version>
   </properties>
